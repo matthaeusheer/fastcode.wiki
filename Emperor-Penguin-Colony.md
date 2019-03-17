@@ -1,3 +1,11 @@
+## Confusing Points in Algorithm
+
+- How can the spiral movement be correctly computed for higher dimension objective functions?
+- Why is the heat radiation (equ. 6) computed over and over even though it contains no latent variable?
+- What is meant with update heat radiation at the end of each iteration? Is the attenuation coefficient meant?
+- What should the attenuation coefficient be set to? Is it constant over the entire runtime of the algorithm or does its value get updated?
+- What would good step sizes be for the updates of the individual latent variable updates?
+
 ## Potential Optimizations
 
 - [ ] use the same allocated memory each time for the population copy.

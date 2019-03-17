@@ -20,4 +20,5 @@ See paper called:
 - [ ] move computations out of loops such as the radiation computation that is in the innermost loop yet only needs to be computed once in the entire algorithm.
 - [ ] optimize the spiral computation. There are a lot of approximations that can be done here. Make use of the testing framework to ensure numerical correctness.
 - [ ] refactor some methods into macros to potentially enable the compiler to do more general optimizations.
-- [ ] Reduce the number of calls to `compute_common_sum`. Currently four such calls are made for each spiral udpate (for two dimensions). This can be reduced to a single call since the value does not change for a single "dimension pair".
+- [ ] reduce the number of calls to `compute_common_sum`. Currently four such calls are made for each spiral update (for two dimensions). This can be reduced to a single call since the value does not change for a single "dimension pair".
+- [ ] using `fmin` and `fmax` will probably be faster than using the current macros.

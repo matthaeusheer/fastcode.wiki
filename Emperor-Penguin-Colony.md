@@ -5,6 +5,7 @@
 - What is meant with update heat radiation at the end of each iteration? Is the attenuation coefficient meant?
 - What should the attenuation coefficient be set to? Is it constant over the entire runtime of the algorithm or does its value get updated?
 - What would good step sizes be for the updates of the individual latent variable updates?
+- What is the point of the `b * 1/b * ln ...` in the first exponent of equ. 18?
 
 ## Potential Optimizations
 

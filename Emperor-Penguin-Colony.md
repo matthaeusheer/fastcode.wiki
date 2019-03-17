@@ -1,3 +1,9 @@
+## Other Resources
+
+See paper called:
+
+> Emperor Penguin Optimizer: A bio-inspired algorithm for engineering problems.
+
 ## Confusing Points in Algorithm
 
 - How can the spiral movement be correctly computed for higher dimension objective functions?

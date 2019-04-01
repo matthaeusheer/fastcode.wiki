@@ -1,6 +1,6 @@
-## Goals
+# FastCode Project
 
-### Automatic Benchmarking
+## Automatic Benchmarking
 
 We use a python wrapper to automate benchmarking. This will configure a small C benchmarker that measures runtime of the algorithm.
 
@@ -19,12 +19,22 @@ The python wrapper should be able to perform the following automatically:
 - Output runtime and performance graphs generated from the numbers returned from the C benchmarking too.
 - (Possibly output a convergence graph for correctness.)
 
-### Style
+## Style
 
 An indentation of 2 spaces should be used throughout the code.
 
-## Notes
+## Algorithm functions
+An algorithm function must have the following signature:  
+```
+double* algo_name(double(*objective_function)(const double* const, size_t),
+                  size_t size,
+                  size_t dim,
+                  size_t max_iterations,
+                  const double* const min_values,
+                  const double* const max_values);
+```
 
+## Objective functions
 Please ensure that all algorithm implementations allow to pass the objective function when calling them. The base signature of the objective functions is the following:
 
 ```

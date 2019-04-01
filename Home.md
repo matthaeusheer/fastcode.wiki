@@ -25,7 +25,8 @@ An indentation of 2 spaces should be used throughout the code.
 
 ## Algorithm functions
 An algorithm function must have the following signature:  
-```
+
+```c++
 double* algo_name(double(*objective_function)(const double* const, size_t),
                   size_t size,
                   size_t dim,
@@ -37,7 +38,7 @@ double* algo_name(double(*objective_function)(const double* const, size_t),
 ## Objective functions
 Please ensure that all algorithm implementations allow to pass the objective function when calling them. The base signature of the objective functions is the following:
 
-```
+```c++
 double(*obj)(const double* const, size_t)
 ```
 

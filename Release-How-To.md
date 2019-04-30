@@ -27,3 +27,10 @@ Et voilà, you just created a release.
 > happen there. For instance, suppose you tag the last commit of a PR for a release, but
 > then rebase-merge onto master once the PR is completed and delete the merged branch, the
 > actual commit you tagged will no longer exist. This is not desired.
+
+### Using Releases
+
+Releases can then be used on GitHub to download the code as it was at the time of the
+release. Moreover, you will be able to locally checkout to that state using
+
+    git checkout v1.2.3

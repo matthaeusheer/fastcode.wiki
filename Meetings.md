@@ -8,4 +8,5 @@
 
 ## Take aways
 - Keep it simple and focus on one algo & obj func. We probably pushed it way to far in terms of scope and concentrated way too little on performance analysis and optimisation which should be the only thing from now on.
-- xor random (avx version somewhere)
+- For random number generation: xor random (avx version somewhere)
+- For profiling: VTune by Intel

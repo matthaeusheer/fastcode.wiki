@@ -50,6 +50,6 @@ For dimension size 100, swarm size 10^6, iteration count 1000:
 
     16 + 12*10^8 + 8*10^6 + 4*1100 = 1,208,004,416 = 2^(30.17)
 
-This is slightly more than 1GB of memory (2^(30) bytes). Note that memory
+This is slightly more than 1GB of memory (`2^(30)` bytes). Note that memory
 consumption is mostly determined by the `12(dim * swarm)` term.
 

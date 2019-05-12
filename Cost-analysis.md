@@ -40,7 +40,8 @@
 
 # Memory Usage
 
-## PSO 
+## PSO
+
 ### Initialisation
 
 All in number of floats:
@@ -54,6 +55,7 @@ All in number of floats:
 - `p_velocity` = dim * swarm size
 - `global_best_fitness` = 1 (copy)
 - `pso_best_fitness()` uses 1 temporary float
+- `pso_gen_init_velocity()` temporarily assigns swarm size * dim array
 
 ### Iteration
 
@@ -68,6 +70,9 @@ Solution memory allocation:
 - `best_solution` = dim
 
 ### Total Memory Usage
+
+This does not count the temporary allocation in the initialization of
+`pso_gen_init_velocity()`.
 
 In floats:
 

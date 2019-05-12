@@ -46,7 +46,7 @@ In bytes:
 
 ### Example
 
-For dimension size 100, swarm size 10^6, iteration count 1000:
+For dimension size `100`, swarm size `10^6`, iteration count `1000`:
 
     16 + 12*10^8 + 8*10^6 + 4*1100 = 1,208,004,416 = 2^(30.17)
 

@@ -5,10 +5,6 @@
 # Squirrel
 
 # PSO
-
-## Memory Usage
-
-### Initialisation
 - n = population_size*dim
 
 - 'pso_rand_init' = 5n 
@@ -20,6 +16,11 @@
 -
 ----
 - Total Flops : 7 + 7n + swarm_size*obj_func_flops + max_iter*(12n + swarm_size*obj_func_flops)
+
+
+## Memory Usage
+
+### Initialisation
 
 All in number of floats:
 

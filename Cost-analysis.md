@@ -1,10 +1,10 @@
 # Objective Functions
-#### Sum = dim * 1
-#### Sum of Squares = dim * 2
-#### Sphere = dim * 2
-#### Griewank = dim * 6
-#### Rastigrin  = dim * 7
-#### Rosenbrock = (dim-1) * 8
+#### `Sum` = dim * 1
+#### `Sum of Squares` = dim * 2
+#### `Sphere` = dim * 2
+#### `Griewank` = dim * 6
+#### `Rastigrin`  = dim * 7
+#### `Rosenbrock` = (dim-1) * 8
 
 # GWO
 
@@ -20,12 +20,12 @@
 # PSO
 - n = population_size*dim
 ## Flop count for each function
-- 'pso_rand_init' = 5n 
-- 'pso_eval_fitness' = population_size*objective_func_flopCount 
-- 'pso_gen_init_velocity' = 5 + 2n 
-- 'pso_generate_vel_limit' = 2 flops
-- 'pso_update_velocity' =  11n flops
-- 'pso_update_position' = n flops
+- `pso_rand_init` = 5n 
+- `pso_eval_fitness` = population_size*objective_func_flopCount 
+- `pso_gen_init_velocity` = 5 + 2n 
+- `pso_generate_vel_limit` = 2 flops
+- `pso_update_velocity` =  11n flops
+- `pso_update_position` = n flops
 
 ## Initialisation
 - 7 + 7n + population_size*objective_func_flopCount flops

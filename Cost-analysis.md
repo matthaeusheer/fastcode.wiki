@@ -9,7 +9,7 @@
 # GWO
 
 
-##### Total Flops = 4*n + population_size*objective_func_flopCount + max_iter*(31n + population_size*objective_func_flopCount)
+##### Total Flops = 4*n + population_size * objective_func_flopCount + max_iter*(31n + population_size*objective_func_flopCount)
 
 # Pengu
 

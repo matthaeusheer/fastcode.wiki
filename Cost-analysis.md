@@ -17,7 +17,7 @@
 
 ## Iteration
 
-## Total Flops : 7 + 7n + swarm_size*obj_func_flops + max_iter*(12n + swarm_size*obj_func_flops)
+### Total Flops : 7 + 7n + swarm_size*obj_func_flops + max_iter*(12n + swarm_size*obj_func_flops)
 
 
 ## Memory Usage

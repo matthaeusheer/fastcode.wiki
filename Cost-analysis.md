@@ -27,13 +27,13 @@
 - `pso_update_velocity` =  11n flops
 - `pso_update_position` = n flops
 
-## Flop Count in Initialization
+### Flop Count in Initialization
 - `7 + 7n + population_size*objective_func_flopCount` flops
 
-## Flop Count Iteration
-- `max_iter*(12n + swarm_size*obj_func_flops)`
+### Flop Count Iteration
+- `max_iter*(12n + swarm_size*obj_func_flops)` flops
 
-##### Total Flop Count 
+### Total Flop Count 
 - `7 + 7n + swarm_size*obj_func_flops + max_iter*(12n + swarm_size*obj_func_flops)` flops
 
 ## Memory Usage

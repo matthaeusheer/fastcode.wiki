@@ -1,3 +1,11 @@
+# Objective Functions
+## Sum = dim * 1
+## Sum of Squares = dim * 2
+## Sphere = dim * 2
+## Griewank = dim * 6
+## Rastigrin  = dim * 7
+## Rosenbrock = (dim-1) * 8
+
 # GWO
 
 # Pengu

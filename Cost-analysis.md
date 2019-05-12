@@ -1,4 +1,6 @@
-# Objective Functions
+#Flop Count
+
+## Objective Functions
 - `Sum` = dim * 1
 - `Sum of Squares` = dim * 2
 - `Sphere` = dim * 2
@@ -6,20 +8,20 @@
 - `Rastigrin`  = dim * 7
 - `Rosenbrock` = (dim-1) * 8
 
-# GWO
+## GWO
 
 
 ##### Total Flops = 4*n + population_size * objective_func_flopCount + max_iter*(31n + population_size*objective_func_flopCount)
 
-# Pengu
+## Pengu
 
-# Squirrel
+## Squirrel
 
-##### Total Flops = 
+#### Total Flops = 
 
-# PSO
+## PSO
 - n = population_size*dim
-## Flop count for each function
+### Flop count for each function
 - `pso_rand_init` = 5n 
 - `pso_eval_fitness` = population_size*objective_func_flopCount 
 - `pso_gen_init_velocity` = 5 + 2n 
@@ -33,11 +35,12 @@
 ### Flop Count Iteration
 - `max_iter*(12n + swarm_size*obj_func_flops)` flops
 
-### Total Flop Count 
+#### Total Flop Count 
 - `7 + 7n + swarm_size*obj_func_flops + max_iter*(12n + swarm_size*obj_func_flops)` flops
 
-## Memory Usage
+# Memory Usage
 
+## PSO 
 ### Initialisation
 
 All in number of floats:

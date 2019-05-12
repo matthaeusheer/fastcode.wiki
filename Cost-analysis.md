@@ -13,9 +13,12 @@
 - 'pso_generate_vel_limit' = 2 flops
 - 'pso_update_velocity' =  11n flops
 - 'pso_update_position' = n flops
-## Initialisationn
+
+## Initialisation
+- 7 + 7n + population_size*objective_func_flopCount flops
 
 ## Iteration
+- max_iter*(12n + swarm_size*obj_func_flops)
 
 ### Total Flops : 7 + 7n + swarm_size*obj_func_flops + max_iter*(12n + swarm_size*obj_func_flops)
 

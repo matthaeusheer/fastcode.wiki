@@ -36,4 +36,10 @@ Solution memory allocation:
 
 ### Total Memory Usage
 
-4 + 3(dim * swarm) + (2 * swarm) + iter + dim
+In floats:
+
+    4 + 3(dim * swarm) + (2 * swarm) + iter + dim
+
+In bytes:
+
+    16 + 12(dim * swarm) + (8 * swarm) + [4 * (iter + dim)]

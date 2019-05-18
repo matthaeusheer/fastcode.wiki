@@ -6,7 +6,22 @@
 **Frequency**: 2.60GHz, 3.50GHz Turbo boost  
 **Max. memory bandwidth**: 34.1 GB/s   
 **Graphics**: GeForce GTX 960M/PCIe/SSE2  
-**Number cores**: 4 physical, 8 virtual  
+**Number cores**: 4 physical, 8 virtual
+**Intrinsics**: AVX2  (m256, 8 floats)  
+
+# Peak performance calculations
+The intel export spec sheet ([intel export spec](https://www.intel.com/content/dam/support/us/en/documents/processors/APP-for-Intel-Core-Processors.pdf)) states 
+166.4 GFlop/s. (for all cores) Let's calculate...  
+
+Performance [GFlop/s] = (CPU speed in GHz) x (CPU instruction per cycle) x (N cores)  
+## Double precision
+### Multicore
+Peak Performance [GFlop/s] = 2.6 GHz * 2 (FMA mult + add) * 2 (2 FMA ports) * 4 (SIMD with doubles) * 4 (n cores) = 166.4 GFlop/s  
+### Single core
+Divide by n cores: 166.4 GFflop/s / 4 = 41.6 GFlop/s  
+Performance [Flop/cycle] = 41.6 GFlop/s / (2.6 GHz) = 16 Flop/cycle
+## **Single** precision
+Performance [Flop/cycle] = **32 Flop/cycle** (since the SIMD with is 8 floats)
 
 # Output of ```cat /proc/cpuinfo```
 ```

@@ -4,7 +4,7 @@
 **Cache size**: 6 MB  
 **Processor**: Intel® Core™ i7-6700HQ CPU  
 **Frequency**: 2.60GHz, 3.50GHz Turbo boost  
-**Max. memory bandwidth**: 34.1 GB/s = 13.1 B/s for 2.6 GHz frequency  
+**Max. memory bandwidth**: 34.1 GB/s = 13.1 B/cycle for 2.6 GHz frequency  
 **Graphics**: GeForce GTX 960M/PCIe/SSE2  
 **Number cores**: 4 physical, 8 virtual
 **Intrinsics**: AVX2  (m256, 8 floats)  

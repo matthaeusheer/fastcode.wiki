@@ -3,7 +3,7 @@
 
 See papers called:
 
-> Emperor Penguin Optimizer: A bio-inspired algorithm for engineering problems.
+> Emperor Penguins Colony: a new metaheuristic algorithm for optimization.
 
 > The Spiral Optimization Algorithm: Convergence Conditions and Settings.
 
